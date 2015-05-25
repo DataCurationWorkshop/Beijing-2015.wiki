@@ -22,7 +22,7 @@
 ** give toolkit as bundle
 ** possible email people about making sure bundle + slides will be available.
 
-## DAY 2
+### DAY 2
 Metadata for data curation
 * Different types of metadata
 * Provenance
